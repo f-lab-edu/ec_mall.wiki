@@ -50,6 +50,7 @@
 * Java
 * Spring Boot
 * Gradle
+* MySQL
 * AWS
 * Redis
 * MyBatis
