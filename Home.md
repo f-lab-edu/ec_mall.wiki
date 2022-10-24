@@ -6,3 +6,6 @@
 
 ### 3. 화면 설계
 * [화면 설계 바로가기](https://github.com/f-lab-edu/ec_mall/wiki/3.-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84)
+
+### 4. Merge 종류
+* [Merge / Squash & Merge / Rebase & Merge](https://github.com/f-lab-edu/ec_mall/wiki/4.-Git-Merge-%EC%A2%85%EB%A5%98)
